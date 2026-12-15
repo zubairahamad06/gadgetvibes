@@ -85,3 +85,56 @@
 .confirm-order-btn{width:100%;line-height:1.5}
 @media(max-width:800px){.site-header{gap:12px}.site-header .logo{margin-right:auto}.cart-header-link{padding:8px 10px;font-size:11px}.review-layout{grid-template-columns:1fr}.review-card{padding:23px}}
 @media(max-width:420px){.brand-name{font-size:14px}.brand-logo-img{width:30px;height:30px}.cart-header-link{padding:7px 8px}.site-header{padding:0 4%}.menu-toggle{font-size:22px}}
+
+/* Hide green hero glow only on mobile - Home page */
+@media (max-width: 600px) {
+  .hero-art .art-glow {
+    display: none !important;
+  }
+}
+
+
+/* FINAL MOBILE HOME HERO SPACING FIX */
+@media screen and (max-width: 600px) {
+
+  /* Remove unused hero image area completely */
+  .hero-art {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Let hero section fit its actual content */
+  .hero {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 35px 7% 22px !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+  }
+
+  .hero-copy {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hero-proof {
+    margin-top: 30px !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* Keep ticker directly below hero */
+  .ticker {
+    margin: 0 !important;
+    position: relative;
+    padding: 16px 5% !important;
+  }
+}
+
