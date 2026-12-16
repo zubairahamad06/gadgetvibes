@@ -26,7 +26,11 @@ function changeQuantity(id,delta){const item=cart.find(x=>x.id===id);if(!item)re
 function removeFromCart(id){const product=products.find(p=>p.id===id);if(!product)return;if(!window.confirm(`Do you want to remove ${product.name} from your cart?`))return;cart=cart.filter(x=>x.id!==id);saveCart();showCartToast(`${product.name} removed from cart.`);}
 function renderCart(){
  const count=cart.reduce((sum,item)=>sum+item.quantity,0);
- document.querySelectorAll("#cartCount").forEach(el=>el.textContent=count);
+
+document.querySelectorAll(".nav-cart-count").forEach(el => {
+    el.textContent = count;
+});
+
  const itemsEl=document.getElementById("cartItems");
  const totalEl=document.getElementById("cartTotal");
  const checkout=document.getElementById("checkoutButton");
