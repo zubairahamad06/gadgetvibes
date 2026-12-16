@@ -11,7 +11,7 @@
 /* Shopping cart */
 .shop-controls{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:flex-end}
 .cart-open-btn{border:0;background:#172b19;color:#fff;padding:12px 16px;font:700 12px 'DM Sans';cursor:pointer;display:inline-flex;align-items:center;gap:9px}
-.cart-open-btn span{background:var(--green);color:#172116;min-width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:10px}
+.cart-open-btn span{background:var(--green-dark);color:#172116;min-width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:10px}
 .cart-modal{width:min(100%,620px)}
 .cart-items{max-height:260px;overflow:auto;margin:22px 0 12px;border-top:1px solid var(--line)}
 .empty-cart{padding:24px 8px;color:var(--muted);font-size:13px;text-align:center}
@@ -85,7 +85,6 @@
 .confirm-order-btn{width:100%;line-height:1.5}
 @media(max-width:800px){.site-header{gap:12px}.site-header .logo{margin-right:auto}.cart-header-link{padding:8px 10px;font-size:11px}.review-layout{grid-template-columns:1fr}.review-card{padding:23px}}
 @media(max-width:420px){.brand-name{font-size:14px}.brand-logo-img{width:30px;height:30px}.cart-header-link{padding:7px 8px}.site-header{padding:0 4%}.menu-toggle{font-size:22px}}
-
 /* Hide green hero glow only on mobile - Home page */
 @media (max-width: 600px) {
   .hero-art .art-glow {
@@ -137,6 +136,7 @@
     padding: 16px 5% !important;
   }
 }
+
 
 
 /* Cart Icon */
@@ -196,5 +196,3 @@
   background: #eff9e9;
   border-color: #39b54a;
 }
-
-
