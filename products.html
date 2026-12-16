@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Products | Gadget Vibes</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
-<body><header class="site-header"><a class="logo" href="index.html"><img class="brand-logo-img" src="gadget-vibes-logo.png" alt=""> <span class="brand-name">GADGET VIBES</span></a><nav class="nav" id="nav"><a href="index.html">Home</a><a class="active" href="products.html">Products</a><a href="contact.html">Contact</a></nav><a class="header-cta" href="contact.html">Get in touch <span>↗</span></a><a class="cart-header-link" href="cart.html" aria-label="Open shopping cart">Cart <span class="nav-cart-count" id="cartCount">0</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
+<body><header class="site-header"><a class="logo" href="index.html"><img class="brand-logo-img" src="gadget-vibes-logo.png" alt=""> <span class="brand-name">GADGET VIBES</span></a><nav class="nav" id="nav"><a href="index.html">Home</a><a class="active" href="products.html">Products</a><a href="contact.html">Contact</a></nav><a class="header-cta" href="contact.html">Get in touch <span>↗</span></a>
+   <!-- Cart Icon -->
+
+<a href="cart.html" class="cart-header-link">
+  <span class="cart-icon-wrap">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/>
+      <circle cx="20" cy="21" r="1"/>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+    </svg>
+    <span class="nav-cart-count">0</span>
+  </span>
+  <span class="cart-label">Cart</span>
+</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></header>
 <main><section class="page-hero"><span class="eyebrow"><i></i> THE COLLECTION</span><h1>Find the tech that<br><span>fits your vibe.</span></h1><p>Explore our range of audio essentials and everyday watches.</p></section>
 <section class="section products-section"><div class="product-toolbar"><div><span class="eyebrow">OUR PRODUCTS</span><h2>Shop the collection</h2></div><div class="shop-controls"><div class="filters" id="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="headphones">Headphones</button><button class="filter" data-filter="earbuds">Earbuds</button><button class="filter" data-filter="watches">Watches</button></div></div></div><div class="product-grid" id="productGrid"></div></section>
 </main><footer class="footer"><a class="logo" href="index.html"><img class="brand-logo-img" src="gadget-vibes-logo.png" alt=""> <span class="brand-name">GADGET VIBES</span></a><p>Everyday tech. Elevated style.</p><div><a href="index.html">Home</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> Gadget Vibes. All rights reserved.</small></footer>
